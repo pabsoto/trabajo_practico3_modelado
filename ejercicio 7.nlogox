@@ -973,4 +973,23 @@ end]]></code>
     </shape>
   </linkShapes>
   <previewCommands>setup repeat 75 [ go ]</previewCommands>
+  <experiments>
+    <experiment name="experiment" repetitions="30" sequentialRunOrder="true" runMetricsEveryStep="false" timeLimit="500">
+      <setup>setup</setup>
+      <go>go</go>
+      <metrics>
+        <metric>polarizacion</metric>
+        <metric>vecinos_promedio</metric>
+      </metrics>
+      <constants>
+        <enumeratedValueSet variable="peso_separacion">
+          <value value="1.5"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="peso_cohesion">
+          <value value="1"></value>
+        </enumeratedValueSet>
+        <steppedValueSet variable="peso_alineacion" first="0" step="0.5" last="2.5"></steppedValueSet>
+      </constants>
+    </experiment>
+  </experiments>
 </model>
